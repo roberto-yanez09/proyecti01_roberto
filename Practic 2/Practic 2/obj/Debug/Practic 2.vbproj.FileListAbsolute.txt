@@ -1,0 +1,12 @@
+C:\ROBERTO 24650\Practic 2\Practic 2\bin\Debug\Practic 2.exe.config
+C:\ROBERTO 24650\Practic 2\Practic 2\bin\Debug\Practic 2.exe
+C:\ROBERTO 24650\Practic 2\Practic 2\bin\Debug\Practic 2.pdb
+C:\ROBERTO 24650\Practic 2\Practic 2\bin\Debug\Practic 2.xml
+C:\ROBERTO 24650\Practic 2\Practic 2\obj\Debug\Practic 2.vbprojAssemblyReference.cache
+C:\ROBERTO 24650\Practic 2\Practic 2\obj\Debug\Practic_2.Form1.resources
+C:\ROBERTO 24650\Practic 2\Practic 2\obj\Debug\Practic_2.Resources.resources
+C:\ROBERTO 24650\Practic 2\Practic 2\obj\Debug\Practic 2.vbproj.GenerateResource.cache
+C:\ROBERTO 24650\Practic 2\Practic 2\obj\Debug\Practic 2.vbproj.CoreCompileInputs.cache
+C:\ROBERTO 24650\Practic 2\Practic 2\obj\Debug\Practic 2.exe
+C:\ROBERTO 24650\Practic 2\Practic 2\obj\Debug\Practic 2.xml
+C:\ROBERTO 24650\Practic 2\Practic 2\obj\Debug\Practic 2.pdb
